@@ -214,7 +214,9 @@ pod install
    pod spec lint HttpsRefreshNetWork.podspec --verbose
    ```
 
-   **最后解决方法**
+# 最后解决方法
+
+
 
    ```
     pod repo push initialPod HttpsRefreshNetWork.podspec --allow-warnings
