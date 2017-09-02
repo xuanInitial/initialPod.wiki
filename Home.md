@@ -3,7 +3,7 @@ Welcome to the initialPod wiki!
 
 1.
 
- ![065DE7E0-FDED-42E3-B4EA-A700F7F094E1](/Users/sky/Desktop/065DE7E0-FDED-42E3-B4EA-A700F7F094E1.png)
+ ![1.1]()
 
 2.![屏幕快照 2017-09-02 上午10.59.08](/Users/sky/Desktop/屏幕快照 2017-09-02 上午10.59.08.png)
 
