@@ -1,5 +1,6 @@
 Welcome to the initialPod wiki!
-###一、创建自己的 **github** 仓库###
+
+## 一、创建自己的 github 仓库
 
 1.
 
@@ -53,9 +54,9 @@ defaults write com.apple.finder AppleShowAllFiles -bool false
 
 
 
-###二、创建静态库###
+## 二、创建静态库
 
-#####基于pod自动创建#####
+### 基于pod自动创建
 
 1.执行命令`pod lib create xxx`。 
 
@@ -159,7 +160,7 @@ pod install
 
 
 
-### 三、添加私有的 Repo 安装到你的 CocoaPods 中
+##  三、添加私有的 Repo 安装到你的 CocoaPods 中
 
 1. ```
    cd xxx #你对应的项目文件夹
@@ -237,7 +238,7 @@ pod install
 
 
 
-### 四、使用方法
+##  四、使用方法
 
 Podfile文件里面 添加
 
