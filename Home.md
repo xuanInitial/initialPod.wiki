@@ -3,9 +3,10 @@ Welcome to the initialPod wiki!
 
 1.
 
- ![1.1]()
+ ![1.1](https://github.com/xuanInitial/initialPod/blob/master/AllImage/1.1.png)
 
-2.![屏幕快照 2017-09-02 上午10.59.08](/Users/sky/Desktop/屏幕快照 2017-09-02 上午10.59.08.png)
+2.
+![1.2](https://github.com/xuanInitial/initialPod/blob/master/AllImage/1.2.png)
 
 
 
