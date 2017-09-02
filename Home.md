@@ -1,5 +1,5 @@
 Welcome to the initialPod wiki!
-###一、创建自己的 **github** 仓库
+###一、创建自己的 **github** 仓库###
 
 1.
 
@@ -53,9 +53,9 @@ defaults write com.apple.finder AppleShowAllFiles -bool false
 
 
 
-###二、创建静态库
+###二、创建静态库###
 
-#####基于pod自动创建
+#####基于pod自动创建#####
 
 1.执行命令`pod lib create xxx`。 
 
@@ -138,7 +138,8 @@ pod install
 
 > 一顿乱操作  然后上传失败.......
 
-找到一个好用的工具![屏幕快照 2017-09-02 上午11.27.53](/Users/sky/Desktop/屏幕快照 2017-09-02 上午11.27.53.png)
+找到一个好用的工具
+​![2.5](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.5.png)
 
 [下载地址](https://desktop.github.com/) 
 
@@ -150,7 +151,7 @@ pod install
 
 
 
-![2.5](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.5.png)
+![2.5.1](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.5.1.png)
 
 直接添加你的代码就可以上传到github了
 
@@ -222,17 +223,17 @@ pod install
    >
    > --allow-warnings ：忽略警告
 
-   ​![2.3](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.3.png)
+   ​![3.3](https://github.com/xuanInitial/initialPod/blob/master/AllImage/3.3.png)
 
 4.再进入到 **.cocoapods** 的目录中，可以看到已经发生了变化：
 
-​![2.4](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.4.png)
+​![3.4](https://github.com/xuanInitial/initialPod/blob/master/AllImage/3.4.png)
 
 
 
 5.然后github仓库里面有了你的最新上传
 
-​![2.5](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.5.png)
+​![3.5](https://github.com/xuanInitial/initialPod/blob/master/AllImage/3.5.png)
 
 
 
