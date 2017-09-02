@@ -43,7 +43,7 @@ defaults write com.apple.finder AppleShowAllFiles -bool false
 
 
 
-![B49EAE32-C5AC-4FB0-94D6-A0EFC7DD2922](/Users/sky/Desktop/B49EAE32-C5AC-4FB0-94D6-A0EFC7DD2922.png)
+![1/5](https://github.com/xuanInitial/initialPod/blob/master/AllImage/1.5.png)
 
 
 
@@ -61,7 +61,7 @@ defaults write com.apple.finder AppleShowAllFiles -bool false
 
 > xxx 代码你要生成的pod的名称
 
-![F091FA30-126B-416A-AFD2-8A11C1C1521F](/Users/sky/Desktop/F091FA30-126B-416A-AFD2-8A11C1C1521F.png)
+![2.1](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.1.png)
 
 
 
@@ -150,7 +150,7 @@ pod install
 
 
 
-![屏幕快照 2017-09-02 上午11.32.07](/Users/sky/Desktop/屏幕快照 2017-09-02 上午11.32.07.png)
+![2.5](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.5.png)
 
 直接添加你的代码就可以上传到github了
 
@@ -222,17 +222,17 @@ pod install
    >
    > --allow-warnings ：忽略警告
 
-   ​
+   ​![2.3](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.3.png)
 
 4.再进入到 **.cocoapods** 的目录中，可以看到已经发生了变化：
 
-![4D8E1BAF-1BCF-48BE-8710-33315108FCEA](/Users/sky/Desktop/4D8E1BAF-1BCF-48BE-8710-33315108FCEA.png)
+​![2.4](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.4.png)
 
 
 
 5.然后github仓库里面有了你的最新上传
 
-![屏幕快照 2017-09-02 上午11.48.26](/Users/sky/Desktop/屏幕快照 2017-09-02 上午11.48.26.png)
+​![2.5](https://github.com/xuanInitial/initialPod/blob/master/AllImage/2.5.png)
 
 
 
